@@ -1,0 +1,3 @@
+:root{--c1:#1565d8;--c2:#0b3f96;--c3:#27d3ee;--ink:#0a1024;--paper:#f4f7ff}
+:root[data-tema="merah"]{--c1:#d80f2a;--c2:#8d0618;--c3:#ff4d5e;--ink:#100b0d;--paper:#f6f1ec}
+:root[data-tema="ungu"]{--c1:#6c4fd0;--c2:#3b247f;--c3:#b9a6ff;--ink:#140f28;--paper:#f6f3ff}

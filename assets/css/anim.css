@@ -1,0 +1,34 @@
+/* Animasi masuk dan gerak diam */
+.ransom span{animation:jatuh .45s calc(var(--i) * 45ms) cubic-bezier(.3,1.6,.5,1) both}
+.menu li{animation:geser .5s both}
+.menu li:nth-child(1){animation-delay:.15s}
+.menu li:nth-child(2){animation-delay:.23s}
+.menu li:nth-child(3){animation-delay:.31s}
+.menu li:nth-child(4){animation-delay:.39s}
+.menu li:nth-child(5){animation-delay:.47s}
+.menu .aktif .ransom span{animation:goyang .7s calc(var(--i) * 70ms) ease-in-out infinite alternate}
+.menu .aktif button::after{animation:tunjuk .6s ease-in-out infinite alternate}
+.home-art{animation:dariKanan .7s cubic-bezier(.2,.8,.2,1) both}
+.home-art img{animation:napas 7s ease-in-out infinite alternate}
+.home-kiri small,.intro{animation:geser .5s .1s both}
+.balon{animation:pop .5s .5s cubic-bezier(.3,1.8,.5,1) both,apung 2.6s 1s ease-in-out infinite}
+#bg{animation:latar 9s linear infinite;inset:0 -130px}
+.kartu,.kotak,.about,.kontak-foto{animation:naikMasuk .55s both}
+.kartu:nth-child(2),.kotak:nth-child(2){animation-delay:.1s}
+.kartu:nth-child(3){animation-delay:.2s}
+.kartu:nth-child(4){animation-delay:.3s}
+.ekspresi img{animation:pop .4s both,apung 3s ease-in-out infinite}
+.ekspresi img:nth-child(even){animation-delay:.2s,.8s}
+.alat .wa-cepat{animation:panggil 2.2s ease-in-out infinite}
+@keyframes jatuh{from{opacity:0;translate:0 -26px;scale:1.5}}
+@keyframes geser{from{opacity:0;translate:-60px 0}}
+@keyframes goyang{to{translate:0 -5px}}
+@keyframes tunjuk{to{translate:-9px -50%}}
+@keyframes dariKanan{from{translate:100% 0}}
+@keyframes napas{to{scale:1.07}}
+@keyframes pop{from{opacity:0;scale:.3}}
+@keyframes apung{50%{translate:0 -7px}}
+@keyframes latar{to{translate:129.4px 0}}
+@keyframes naikMasuk{from{opacity:0;translate:0 50px}}
+@keyframes panggil{0%,70%,100%{scale:1}78%{scale:1.12}86%{scale:.97}}
+.home-art{overflow:hidden}

@@ -1,0 +1,17 @@
+.home{position:absolute;inset:0}
+.home-art{position:absolute;top:0;right:0;bottom:0;width:52%;clip-path:polygon(22% 0,100% 0,100% 100%,0 100%);background:var(--paper)}
+.home-art::before{content:"";position:absolute;inset:0;clip-path:polygon(3% 0,100% 0,100% 100%,0 100%);margin-left:2.5%;background:var(--c3)}
+.home-art img{position:absolute;inset:0 0 0 5%;width:95%;height:100%;object-fit:cover;object-position:50% 8%;clip-path:polygon(20% 0,100% 0,100% 100%,0 100%);transition:opacity .2s,transform .25s}
+.home-art img.ganti{opacity:0;transform:translateX(40px)}
+.home-kiri{position:relative;width:54%;height:100%;padding:76px 0 70px 6vw;display:flex;flex-direction:column;justify-content:center;gap:14px;z-index:2;overflow-y:auto}
+.home-kiri small{letter-spacing:.3em;font-weight:700}
+.home-kiri h1{font-size:clamp(46px,7vw,100px)}
+.intro{background:var(--ink);padding:12px 18px;max-width:440px;transform:rotate(-.8deg);box-shadow:8px 8px 0 #0004;line-height:1.5}
+.menu{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:8px;max-width:500px}
+.menu button{width:100%;text-align:left;padding:6px 44px 6px 16px;font-size:clamp(24px,3.2vw,40px);position:relative;transition:transform .15s}
+.menu button::before{content:"";position:absolute;inset:0;background:var(--ink);transform:skewX(-14deg) scaleX(0);transform-origin:left;transition:transform .18s}
+.menu button::after{content:"\25C0";position:absolute;right:18px;top:50%;translate:0 -50%;font-size:18px;opacity:0}
+.menu button .ransom{position:relative;gap:6px}
+.menu .aktif button{transform:translateX(22px)}
+.menu .aktif button::before{transform:skewX(-14deg) scaleX(1)}
+.menu .aktif button::after{opacity:1}
